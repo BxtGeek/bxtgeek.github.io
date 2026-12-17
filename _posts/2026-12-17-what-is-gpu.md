@@ -141,7 +141,7 @@ Keeping intermediate data on the GPU can improve performance by reducing unneces
 
 To understand how GPUs achieve massive parallelism, we need to look at their internal architecture.
 
-![GPU basics and architecture]("/assets/img/posts/GPU basics and architecture.png")
+![GPU basics and architecture](/assets/img/posts/GPU-basics-and-architecture.png)
 
 Let's use NVIDIA GPU terminology as an example. AMD and Intel GPUs use different architectural names and organizational structures, but many underlying concepts are similar.
 
@@ -151,7 +151,7 @@ A modern GPU consists of several major components:
 
 In NVIDIA architecture, the GPU contains multiple **Streaming Multiprocessors (SMs)**.
 
-![Streaming Multiprocessors GPU basics and architecture]("/assets/img/posts/Streaming Multiprocessors GPU basics and architecture.png")
+![Streaming Multiprocessors GPU basics and architecture](/assets/img/posts/assets/img/posts/Streaming-Multiprocessors-GPU-basics-and-architecture.png)
 
 These are among the most important building blocks of an NVIDIA GPU.
 
