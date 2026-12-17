@@ -151,7 +151,7 @@ A modern GPU consists of several major components:
 
 In NVIDIA architecture, the GPU contains multiple **Streaming Multiprocessors (SMs)**.
 
-![Streaming Multiprocessors GPU basics and architecture](/assets/img/posts/assets/img/posts/Streaming-Multiprocessors-GPU-basics-and-architecture.png)
+![Streaming Multiprocessors GPU basics and architecture](/assets/img/posts/Streaming-Multiprocessors-GPU-basics-and-architecture.png)
 
 These are among the most important building blocks of an NVIDIA GPU.
 
