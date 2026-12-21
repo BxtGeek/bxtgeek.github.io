@@ -6,10 +6,7 @@ categories:
 image:
   path: /assets/img/posts/distrobox-the-linux-tool-everyone-should-know.webp
 ---
-# Obsession with 4K
-# The Obsession with 4K: Why Computers Love This One Number
- 
-## It starts with an empty folder
+The Obsession with 4K: Why Computers Love This One Number. It starts with an empty folder
  
 Open a terminal, anywhere — your laptop, a server, a Raspberry Pi — and type this:
  
