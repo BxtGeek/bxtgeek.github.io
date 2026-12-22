@@ -4,7 +4,7 @@ date: 2026-12-17 00:00:00 +0530
 categories: 
   - "linux"
 image:
-  path: /assets/img/posts/distrobox-the-linux-tool-everyone-should-know.webp
+  path: /assets/img/posts/gpu-architecture-explained-how-graphics-processing-units-work.webp
 ---
 # GPU Architecture Explained: How Graphics Processing Units Work
 
