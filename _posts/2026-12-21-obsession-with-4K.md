@@ -4,7 +4,7 @@ date: 2026-12-21 00:00:00 +0530
 categories: 
   - "linux"
 image:
-  path: /assets/img/posts/obsession-with-4k.wepb
+  path: /assets/img/posts/obsession-with-4k.webp
 ---
 The Obsession with 4K: Why Computers Love This One Number. It starts with an empty folder
  
